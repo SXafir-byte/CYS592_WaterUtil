@@ -1,0 +1,4 @@
+pump_id=PUMP-01
+status=ONLINE
+flow_rate_lpm=120
+pressure_psi=45
