@@ -1,4 +1,4 @@
-# Water Utility Security System — small GUI
+# Water Utility Security System
 
 This classroom demonstration uses Python for the interface and Bash/OpenSSL for
 AES-256-CBC backup encryption, SHA-256 integrity monitoring, HMAC-SHA256 and
@@ -6,7 +6,7 @@ RSA signatures. It is not a production backup or ransomware protection system.
 
 ## Starting the GUI
 
-Run on a Linux desktop or in **WSLg** with a GUI display and the Linux versions
+Run on a Linux desktop or in WSLg with a GUI display and the Linux versions
 of Bash, GNU coreutils, `tar`, `find`, and OpenSSL available.
 
 ```bash
@@ -16,7 +16,7 @@ python3 gui.py
 ```
 
 On Debian/Ubuntu with externally-managed Python packages, install
-`tkinterdnd2` in a Python virtual environment instead. If not installed, the
+`tkinterdnd2` in a Python virtual environment. If not installed, the
 GUI still works with **Browse...**, without drag-and-drop.
 
 1. Select or drag a **small test folder**. Nested regular files work; symlinks
