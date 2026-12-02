@@ -41,7 +41,7 @@ intentionally modifies folders selected by drag-and-drop.
 - `scripts/crypto.sh` — encryption, hashing, HMAC and RSA operations
 - `scripts/backup.sh` — backup, verification and recovery of a selected folder
 - `scripts/incident.sh` — integrity checks and sample-only incident simulation
-- `data/` — sample files; `keys/`, `backups/` and `restored/` are created at runtime
+- `data/`, `keys/`, `backups/` and `restored/` are created at runtime
 
 Each monitored folder gets its own backup collection, keyed by its absolute
 path, so backups from one folder are not accidentally restored from another.
