@@ -31,8 +31,8 @@ GUI still works with **Browse...**, without drag-and-drop.
    does **not** overwrite its files. For the included `data/` sample, recovery
    restores the original sample files in-place.
 
-**Simulate incident** is only enabled for the supplied `data/` sample; it never
-intentionally modifies folders selected by drag-and-drop.
+**Simulate incident** is only enabled for the supplied `data/` sample. It never
+ modifies folders selected by drag-and-drop.
 
 ## Files
 
