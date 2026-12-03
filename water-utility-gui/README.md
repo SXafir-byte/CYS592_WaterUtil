@@ -19,7 +19,7 @@ On Debian/Ubuntu with externally-managed Python packages, install
 `tkinterdnd2` in a Python virtual environment. If not installed, the
 GUI still works with **Browse...**, without drag-and-drop.
 
-1. Select or drag a **small test folder**. Nested regular files work; symlinks
+1. Select or drag a small test folder. Nested regular files work; symlinks
    and special files are unsupported.
 2. Click **Generate keys** only the first time.
 3. Click **Create backup** to establish a signed, authenticated baseline.
