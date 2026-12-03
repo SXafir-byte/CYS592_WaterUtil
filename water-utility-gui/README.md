@@ -1,8 +1,8 @@
 # Water Utility Security System
 
-This classroom demonstration uses Python for the interface and Bash/OpenSSL for
+This demo uses Python for the interface and Bash/OpenSSL for
 AES-256-CBC backup encryption, SHA-256 integrity monitoring, HMAC-SHA256 and
-RSA signatures. It is not a production backup or ransomware protection system.
+RSA signatures.
 
 ## Starting the GUI
 
@@ -50,14 +50,8 @@ path, so backups from one folder are not accidentally restored from another.
 
 - The key files reside locally and are not protected against compromise of
   the machine. Store the project in a safe location, not in the selected folder.
-- A signed backup is not necessarily **clean** if taken after an incident.
-- Polling compares content/filenames against the latest verified backup. It
-  does not detect transient modifications occurring between checks.
+- Polling compares content/filenames against the latest verified backup.
 - The sample `data/` restore overwrites existing sample files; other restores
-  write to a separate location. No destructive file-encryption simulation is
-  used.
-- Backup creation is not an atomic snapshot: do not edit files during backup.
-- HMAC key material is exposed in process arguments when OpenSSL runs. This is
-  acceptable only as a teaching simplification, not a production design.
-- No support for symlinks, special files, file permissions as integrity targets,
-  hidden key vaults, cross-machine backups or granular authorization.
+  write to a separate location.
+- Do not edit files during backup.
+- HMAC key material is exposed in process arguments when OpenSSL runs. 
