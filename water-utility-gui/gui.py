@@ -124,7 +124,6 @@ class BackupGUI:
         self.status.set("Folder selected. Create a backup to establish an integrity baseline.")
 
     def on_drop(self, event):
-        # TkDND uses Tcl's list format to quote paths that contain spaces.
         try:
             paths = self.root.tk.splitlist(event.data)
         except tk.TclError:
