@@ -51,7 +51,7 @@ path, so backups from one folder are not accidentally restored from another.
 - The key files reside locally and are not protected against compromise of
   the machine. Store the project in a safe location, not in the selected folder.
 - Polling compares content/filenames against the latest verified backup.
-- The sample `data/` restore overwrites existing sample files; other restores
+- The sample `data/` restore overwrites existing sample files. Other restores
   write to a separate location.
 - Do not edit files during backup.
 - HMAC key material is exposed in process arguments when OpenSSL runs. 
