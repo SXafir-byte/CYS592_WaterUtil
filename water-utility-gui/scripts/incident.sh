@@ -17,7 +17,7 @@ simulate_incident() {
 check_data_integrity() {
     local dir actual
     dir="$(find_latest_verified_backup)" || return 1
-    validate_tree "$DATA" || return 1
+    validate "$DATA" || return 1
     actual="$(mktemp)"
     trap 'rm -f -- "$actual"' RETURN
     make_manifest "$DATA" > "$actual" || return 1
